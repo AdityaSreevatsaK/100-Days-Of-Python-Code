@@ -5,7 +5,7 @@
 beautifulsoup4>=4.13,<5
 requests>=2.32,<3
 selenium>=4.34,<5
-spotipy>=2.25,<3
+spotipy>=2.26.0,<3
 twilio>=9.14.1,<10
 
 # Flask web apps
