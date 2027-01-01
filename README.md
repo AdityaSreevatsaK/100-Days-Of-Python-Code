@@ -1,14 +1,8 @@
-# <p align="center"><i>100 Days of Code - Python.</i></p>
+# 100 Days Of Python Code
 
-<p>This repository contains all 100 days of the 100 Days of Code Python challenge, which is now complete. The projects cover programming fundamentals, games, automation, web development with databases and user accounts, REST APIs, data science and portfolio projects.</p>
+Python projects for all 100 days of the 100 Days of Code challenge, from first scripts and games to automation, web apps, APIs and data science.
 
-To install the packages used by the projects, run `pip install -r requirements.txt`.
-
-The datasets for the notebooks of Days 72 to 81, 99 and 100 are included beside each notebook, which names their source at the top. Day 77 does not need any. The datasets remain under their original owners' terms and are not covered by this repository's MIT licence.
-
-Day 71 has its own `requirements.txt`, and has not been deployed. Day 98 runs on Windows only.
-
-<p style="font-style: italic">List of projects in this repository:</p>
+To install the packages, run `pip install -r requirements.txt`.
 
 ## Beginner.
 * [Day 1](Day1/Day1.py): Band Name Generator. (Variables and data)
@@ -59,7 +53,7 @@ Day 71 has its own `requirements.txt`, and has not been deployed. Day 98 runs on
 * [Day 31](Day31/Day31.py): Flashcard App - Capstone. (Tkinter and Pandas)
 
 ## Intermediate Plus.
-* [Day 32](Day32/Day32.py): Automated Birthday Wisher. (Smptlib and DateTime)
+* [Day 32](Day32/Day32.py): Automated Birthday Wisher. (Smtplib and DateTime)
   * [Challenge](Day32/Day32Challenges/Day32Challenge.py): Wednesday Motivational Quotes - Automated Email.
 * [Day 33](Day33/Day33.py): International Space Station Overhead Notifier. (APIs, Smtplib and DateTime)
   * [Challenge](Day33/Day33Challenge/Day33Challenge.py): Kanye Quotes! (Tkinter and Requests)
@@ -137,6 +131,9 @@ Day 71 has its own `requirements.txt`, and has not been deployed. Day 98 runs on
 * [Day 95](Day95/Day95.py): Night Garden Guard - Shooting Game, inspired by Space Invaders. (Turtle, Tkinter and Random)
 * [Day 96](Day96/Day96.py): Weather Website - Custom API. (Flask, Requests, Bootstrap and Open-Meteo API)
 * [Day 97](Day97/Day97.py): The Little Bazaar - Online Shop with a Simulated Payment. (Flask, Flask-SQLAlchemy, Flask-Login, Flask-WTF and SQLite)
-* [Day 98](Day98/Day98.py): Folder Organiser - Custom Automation. (OS, Pathlib, JSON and Datetime)
+* [Day 98](Day98/Day98.py): Folder Organiser - Custom Automation. (OS, Pathlib, JSON and Datetime; Windows only)
 * [Day 99](Day99/Day99.ipynb): Space Race Analysis. (Pandas, Plotly, Matplotlib and Seaborn)
 * [Day 100](Day100/Day100.ipynb): Analysing Deaths Involving Police in the United States. (Pandas, NumPy, Matplotlib, Seaborn and Plotly)
+
+## Licence
+The code is under the [MIT licence](LICENSE.txt). The datasets belong to their original owners.
