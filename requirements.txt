@@ -3,7 +3,7 @@
 
 # Web requests, scraping, browser automation and APIs
 beautifulsoup4>=4.15.0,<5
-requests>=2.32,<3
+requests>=2.34.2,<3
 selenium>=4.34,<5
 spotipy>=2.26.0,<3
 twilio>=9.14.1,<10
